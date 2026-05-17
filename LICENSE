@@ -1,0 +1,36 @@
+Copyright (c) 2026-present Arthurdentures
+
+All Rights Reserved.
+
+TERMS AND CONDITIONS FOR SOURCE CODE ACCESS
+
+1. GRANT OF LICENSE
+The source code in this repository is made publicly viewable for educational, review, and auditing purposes only. 
+
+2. RESTRICTIONS
+You are strictly prohibited from:
+- Modifying, altering, or creating derivative works of this source code, except solely for the purpose of preparing and submitting Pull Requests as permitted in Section 4.
+- Distributing, publishing, or sublicensing this source code or compiled versions of it anywhere else.
+- Using this source code, or any portion of it, in your own software, mods, or applications.
+- Monetizing or commercially exploiting this source code or any works derived from it.
+
+3. OFFICIAL DISTRIBUTION
+The only authorized, compiled, and monetized versions of this software are distributed officially by the author on Modrinth or other explicitly named official platforms. Any unauthorized distribution of compiled binaries or modified versions is a violation of copyright law.
+
+4. GITHUB TERMS OF SERVICE
+As required by the GitHub Terms of Service, you are granted the right to view and fork this repository within the GitHub platform solely for your personal viewing and for proposing contributions (Pull Requests) to this project. Forking does not grant any rights to redistribute or modify the code outside of the GitHub ecosystem.
+
+5. DISCLAIMER OF WARRANTY
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+6. CONTRIBUTIONS AND PULL REQUESTS
+By submitting a Pull Request, contribution, or suggestion to this repository, you grant the Author a perpetual, irrevocable, worldwide, royalty-free, fully sublicensable, and transferable non-exclusive license to use, modify, distribute, and monetize your contribution as part of the official software without restriction, compensation, or attribution to you.
+
+7. REVERSE ENGINEERING AND DECOMPILATION
+You may not reverse engineer, decompile, disassemble, or attempt to derive the source code of the compiled binaries distributed on official platforms, except and only to the extent that such activity is expressly permitted by applicable law.
+
+8. TERMINATION
+Any breach of these Terms and Conditions automatically terminates your license and right to access, view, or use the source code. Upon termination, you must destroy all copies of the source code in your possession.
+
+9. GOVERNING LAW
+These Terms and Conditions shall be governed by and construed in accordance with the laws of Oregon, without regard to its conflict of law provisions. Any legal action arising under this license shall be brought exclusively in the courts located in Wallowa County.
